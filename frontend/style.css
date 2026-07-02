@@ -1,0 +1,53 @@
+
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    max-width: 720px;
+    margin: 40px auto;
+    background: #f5f6fa;
+    color: #222;
+  }
+  h1 { font-size: 22px; }
+  .card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  button {
+    background: #4f46e5;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  button:hover { background: #4338ca; }
+  button.secondary { background: #6b7280; }
+  #msg { margin: 10px 0; font-size: 14px; }
+  #msg.error { color: #dc2626; }
+  #msg.success { color: #16a34a; }
+  .task {
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .task-actions button { margin-left: 6px; font-size: 12px; padding: 4px 8px; }
+  .status-pill {
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    background: #eef2ff;
+    color: #4338ca;
+  }
+  #authSection, #appSection { display: none; }

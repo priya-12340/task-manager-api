@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Task Manager - API Tester</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<h1>Task Manager (API test UI)</h1>
+<div id="msg"></div>
+
+<!-- login / register -->
+<div class="card" id="authSection">
+  <h3>Login</h3>
+  <input type="email" id="loginEmail" placeholder="Email" />
+  <input type="password" id="loginPassword" placeholder="Password" />
+  <button onclick="login()">Login</button>
+  <button class="secondary" onclick="toggleRegister()">Need an account? Register</button>
+
+  <div id="registerFields" style="display:none; margin-top: 16px;">
+    <h3>Register</h3>
+    <input type="text" id="regName" placeholder="Full name" />
+    <input type="email" id="regEmail" placeholder="Email" />
+    <input type="password" id="regPassword" placeholder="Password" />
+    <select id="regRole">
+      <option value="user">User</option>
+      <option value="admin">Admin</option>
+    </select>
+    <button onclick="register()">Create account</button>
+  </div>
+</div>
+
+<!-- dashboard -->
+<div id="appSection">
+  <div class="card">
+    <p>Logged in as <b id="whoAmI"></b></p>
+    <button class="secondary" onclick="logout()">Logout</button>
+  </div>
+
+  <div class="card">
+    <h3>New Task</h3>
+    <input type="text" id="taskTitle" placeholder="Title" />
+    <textarea id="taskDesc" placeholder="Description (optional)"></textarea>
+    <select id="taskStatus">
+      <option value="pending">Pending</option>
+      <option value="in-progress">In progress</option>
+      <option value="completed">Completed</option>
+    </select>
+    <button onclick="createTask()">Add task</button>
+  </div>
+
+  <div class="card">
+    <h3>Tasks</h3>
+    <div id="taskList"></div>
+  </div>
+</div>
+
+<style src="script.js"></style>
+</body>
+</html>
